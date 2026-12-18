@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Nikhil Sai 👋
 
-<!--
-**nikhil-sai8515/nikhil-sai8515** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student at Sreenidhi University
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer | Web Development Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Currently learning Java, HTML, CSS and Python.
+- 💡 Interested in Web Development and Software Engineering.
+- 🎯 Focused on improving my coding and problem-solving skills.
+
+### 🛠️ Skills
+- Java
+- Python
+- HTML
+- CSS
+
+### 🌐 Portfolio
+[Visit My Portfolio](https://nikhil-sai8515.github.io/my-first-portfolio/)
+
+### 📫 Connect With Me
+- GitHub: [@nikhil-sai8515](https://github.com/nikhil-sai8515)
