@@ -25,6 +25,9 @@ This website showcases my background, technical skills, and interests in softwar
 
 ## 📬 Connect With Me
 - GitHub: https://github.com/nikhil-sai8515
+  ## 📸 Portfolio Preview
+
+![My Portfolio](portfolio.png)
 
 ---
 ⭐ Thank you for visiting my repository!
